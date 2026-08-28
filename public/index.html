@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Hey is ready for an Alloy development session." />
+    <title>Hey | Alloy Ready</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      a:hover { background: #163d35 !important; }
+      @media (max-width: 640px) {
+        main { padding: 20px !important; }
+        section { padding: 32px 24px !important; }
+        h1 { font-size: 48px !important; }
+      }
+    </style>
+  </head>
+  <body style="background: #f3f0e8; color: #17352f; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+    <main style="min-height: 100vh; display: grid; place-items: center; padding: 40px;">
+      <section style="width: min(100%, 920px); padding: 56px; border: 1px solid #c7cec5; border-radius: 24px; background: #fffdf8; box-shadow: 0 20px 60px rgba(23, 53, 47, 0.08);">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 64px;">
+          <span style="width: 12px; height: 12px; border-radius: 50%; background: #dd6b3d;"></span>
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">Alloy session online</span>
+        </div>
+        <p style="margin: 0 0 12px; color: #527068; font-size: 18px;">A small start with room to grow.</p>
+        <h1 style="max-width: 680px; margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(52px, 9vw, 96px); font-weight: 400; letter-spacing: -0.055em; line-height: 0.95;">Hey, the workspace is ready.</h1>
+        <p style="max-width: 590px; margin: 32px 0 0; color: #46615a; font-size: 18px; line-height: 1.7;">The application is running in Docker and connected to Alloy. Use this clean baseline to begin building the product.</p>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 40px;">
+          <a href="/health" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #20594d; color: #ffffff; font-size: 15px; font-weight: 700; text-decoration: none; transition: background 150ms ease;">Check service health</a>
+          <span style="color: #667c76; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px;">Node 22 / port 3000</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
